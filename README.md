@@ -256,6 +256,29 @@ El lab queda local para mostrar la base, pero estuve investigando cómo se manej
 - [ ] Practicar la promoción por horario con Scripts y Scheduler.
 - [ ] Armar un lab de OSPF con un router de distribución.
 
+## Preparación para MTCNA y MTCRE
+
+Mi objetivo es aprobar ambas certificaciones. Para el 8 de febrero de 2027 quiero haber recorrido toda la teoría de los dos programas. Voy a consolidar MTCNA y dedicar la segunda mitad de enero principalmente a MTCRE para profundizar en routing.
+
+| Período | Objetivo de estudio |
+|---|---|
+| 16–31 de diciembre | Repasar MTCNA con foco en Firewall y Wireless. Dejar margen para las fiestas. |
+| 1–15 de enero | Completar los nueve módulos de MTCNA, incluido QoS. Empezar MTCRE con rutas estáticas, ECMP, failover recursivo y enlaces punto a punto. |
+| 16–31 de enero | Priorizar MTCRE. Cubrir VPN, VLAN y OSPF. Mantener repasos cortos de MTCNA. |
+| 1–7 de febrero | Hacer simulacros separados de ambas certificaciones y volver sobre los errores de cada módulo. |
+| Desde el 8 de febrero | Reforzar la práctica en RouterOS y repetir los temas pendientes antes de rendir. |
+
+Como referencia, estimo 24–35 horas de preparación individual para MTCNA, incluidos los simulacros. Mi meta de práctica es superar el 85 % de forma sostenida en cada certificación.
+
+### Cómo voy a estudiar cada módulo
+
+1. Leer la teoría y relacionar los términos en inglés con los menús de WinBox.
+2. Resolver preguntas de opción múltiple y explicar por qué descarté las otras respuestas.
+3. Antes de configurar, dibujar el escenario completo del ISP o de la PyME con equipos, puertos, IP y puertas de enlace. Definir qué quiero lograr y qué pestañas abrir.
+4. Hacer una práctica corta, anticipar el resultado y comprobarlo. Registrar los errores para el próximo repaso.
+
+[Temario oficial MTCNA](https://cdn.mikrotik.com/web-assets/training/course_outlines/MTCNA_course_outline.pdf) · [Temario oficial MTCRE](https://i.mt.lv/cdn/training_pdf/mtcre_outline_2019181161836.pdf)
+
 ## Plan de estudio para soporte en un ISP
 
 Para complementar la preparación de MTCNA y MTCRE, voy a estudiar primero la teoría y el vocabulario de cada tema, ubicar los equipos en la topología y cerrar con una práctica corta en WinBox o un caso de soporte.
