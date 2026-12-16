@@ -270,13 +270,6 @@ Mi objetivo es aprobar ambas certificaciones. Para el 8 de febrero de 2027 quier
 
 Como referencia, estimo 24–35 horas de preparación individual para MTCNA, incluidos los simulacros. Mi meta de práctica es superar el 85 % de forma sostenida en cada certificación.
 
-### Cómo voy a estudiar cada módulo
-
-1. Leer la teoría y relacionar los términos en inglés con los menús de WinBox.
-2. Resolver preguntas de opción múltiple y explicar por qué descarté las otras respuestas.
-3. Antes de configurar, dibujar el escenario completo del ISP o de la PyME con equipos, puertos, IP y puertas de enlace. Definir qué quiero lograr y qué pestañas abrir.
-4. Hacer una práctica corta, anticipar el resultado y comprobarlo. Registrar los errores para el próximo repaso.
-
 [Temario oficial MTCNA](https://cdn.mikrotik.com/web-assets/training/course_outlines/MTCNA_course_outline.pdf) · [Temario oficial MTCRE](https://i.mt.lv/cdn/training_pdf/mtcre_outline_2019181161836.pdf)
 
 ## Plan de estudio para soporte en un ISP
