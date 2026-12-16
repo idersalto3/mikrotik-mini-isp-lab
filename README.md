@@ -256,6 +256,28 @@ El lab queda local para mostrar la base, pero estuve investigando cómo se manej
 - [ ] Practicar la promoción por horario con Scripts y Scheduler.
 - [ ] Armar un lab de OSPF con un router de distribución.
 
+## Plan de estudio para soporte en un ISP
+
+Para complementar la preparación de MTCNA y MTCRE, voy a estudiar primero la teoría y el vocabulario de cada tema, ubicar los equipos en la topología y cerrar con una práctica corta en WinBox o un caso de soporte.
+
+### Primero · De la central a la casa del abonado
+
+- [ ] FTTH y GPON. Dibujar el recorrido de la fibra desde la central hasta el domicilio.
+- [ ] OLT, splitters, CTO y ONT. Identificar dónde está cada elemento y qué función cumple.
+- [ ] Potencia óptica y atenuación. Distinguir la potencia recibida en dBm de la pérdida en dB.
+- [ ] Indicadores PON y LOS. Interpretar las luces según el modelo de ONT y decidir qué revisar después.
+- [ ] VLAN, PPPoE y perfiles de velocidad. Seguir la sesión de `cliente1` por la VLAN 100 y comprobar su plan en el CORE.
+- [ ] Diagnóstico de Wi-Fi. Comparar las pruebas por cable y por Wi-Fi para ubicar una falla.
+
+### Después · Gestión y trabajo de campo
+
+- [ ] CRM y RADIUS. Distinguir la ficha del abonado, la autenticación y el registro de sesiones.
+- [ ] Conectores, fusiones y OTDR. Reconocer los componentes y entender cómo se localiza una falla en la fibra.
+
+### Más adelante · Enrutamiento
+
+- [ ] OSPF y BGP. Diferenciar el enrutamiento interno del ISP del intercambio de rutas con otras redes.
+
 ## Tecnologías y conceptos
 
 MikroTik CHR, RouterOS v7.23.7, VirtualBox, WinBox, Host-Only Adapter, VLAN 802.1Q, PPPoE, IP Pool, DHCP Client y Server, Simple Queues, NAT masquerade, bridge, Static Lease, dst-nat, Firewall Filter (Input), estados de conexión, hardening de servicios, administración por subred de gestión.
